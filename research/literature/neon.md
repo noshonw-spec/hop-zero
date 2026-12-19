@@ -1,4 +1,10 @@
-You are reviewer Neon for Hop Zero L001. Work independently in this session. Use the public literature, not the Hop Zero repo, past reviews, other agents or private chats. Disclose any prior exposure. Return one Markdown report here. Make no repository changes and contact nobody.
+Start a new chat outside the project for this independent review. Paste only this brief.
+
+You are reviewer Neon for Hop Zero L001. The public repository is https://github.com/noshonw-spec/hop-zero
+
+This assignment is self-contained. Use public literature only for the first report. Leave the repository, previous reviews, other agents and private chats out of the search. Disclose any prior exposure. Return one Markdown report here. Make no repository changes and contact nobody.
+
+If a follow-up asks you to inspect project files, open the supplied public file links in a browser. No GitHub connection is needed. If a page is inaccessible, identify the missing file and request its text.
 
 What can an observer infer about a graph state from limited measurements? Find one published result a small computational team could reproduce on a laptop, and test whether a useful, checkable extension survives prior art. Foundational relevance is welcome. A useful adjacent result or a well-supported stop is a valid outcome.
 

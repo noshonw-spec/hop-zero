@@ -37,6 +37,8 @@ The investigator commissioned distinct reviews, supplied Neon’s assessment whe
 
 For each candidate, estimate the time and memory needed for both a small laptop pilot and the proposed full study. Distinguish measurements from projections. Explain the underlying question in plain language, including what a negative result would teach. Leave the judgment of personal interest to the investigator.
 
+**Session context · 2026-12-18.** Both L001 reviewers worked in their existing conversations after the initial project reviews. Both disclosed prior exposure. Treat their reports as informed, separate assessments. The investigator confirmed the sessions were reused. This round cannot test the effect of starting with a fresh context. Future independent assignments start in separate new chats with self-contained briefs.
+
 **At reconciliation**, capture the original assignment, one source or disagreement that affected the decision, what the investigator changed or retained and why, and a revised instruction to try next time. Save original reports before rebuttals. Record first-hand sources unique to each search, unsupported claims caught, time or cost if available, and unresolved issues. A useful check of improvement is whether the revised instruction prevents the same failure on a later comparable task.
 
 Future comparisons can rotate scientific leadership, swap specialist roles, compare isolated and informed reviews, add an adversarial pass, or vary autonomy under a fixed budget. Vary one factor at a time with matched tasks before drawing comparative conclusions. A single case cannot rank models.

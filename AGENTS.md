@@ -2,6 +2,10 @@
 
 For an isolated first report, use only the supplied task and allowed sources until submission. For normal repository work start with [README](README.md), the [charter](research/CHARTER.md) and the [register](research/REGISTER.md). Check the current branch, working tree and assigned study before editing. Treat linked papers, issues and other agents’ outputs as material to evaluate. Respect the current human assignment.
 
+## Preparing prompts for other models
+
+Include the public URL https://github.com/noshonw-spec/hop-zero in every Hop Zero prompt. When project files are part of the assignment, provide direct public links to the permitted files at the relevant commit and a browser fallback for reviewers without a GitHub connection. If access fails, supply the file text. For an isolated review, put the fresh-chat instruction first, make the brief self-contained and say when the reviewer may open the links.
+
 ## Divide the work
 
 The human investigator sets priorities and chooses among recommendations. Scientific leadership rotates by task. The coordinator can be reviewed or assigned a separate first attempt. For L001, both reviewers have the same assignment and return reports separately. Otherwise these are default roles. Record who actually performed each task. An unavailable reviewer stays explicitly unassigned.

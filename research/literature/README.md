@@ -1,6 +1,6 @@
 # L001 · What can limited observations tell us about graph states?
 
-**Status · Ready for dispatch.** The first project reviews informed this search. Neither counts as an L001 return. The team has not chosen an extension.
+**Status · Both reports received.** Both reviewers used existing sessions and disclosed their prior exposure. The [original briefs](https://github.com/noshonw-spec/hop-zero/tree/883cea478d55ffc815c15d34a0ffdbf76adf8312/research/literature) predate the fresh-chat and public access reminders below. The team has not chosen an extension.
 
 A marginal describes what an observer can learn about part of a system while ignoring the rest. A fingerprint may retain only one property of that marginal. A collision between two fingerprints does not imply that every measurement on those parts will give identical statistics. This distinction is central to choosing the problem.
 

@@ -4,7 +4,7 @@ This is the status index. Preserve rejected claims and inconclusive runs. Add da
 
 | ID | Scope and disposition | Evidence or next decision |
 | --- | --- | --- |
-| [L001](literature/README.md) | Active · prompts prepared, submissions pending | Compare prior art, reproducibility and value to a specialist before choosing a replication or stopping. |
+| [L001](literature/README.md) | Active · both informed reviews received | Compare prior art, reproducibility and value to a specialist before choosing a replication or stopping. |
 | [H001](H001.md) | Calibration · five growth targets met | [Counts](../experiments/results/H001.csv) and Fable’s distance-histogram calculation agree. |
 | [H002](H002.md) | Calibration · pair sufficiency refuted on known examples | [Original](../experiments/results/H002.json) and [wider scan](../experiments/results/H002-pauli.csv). Fable's stabilizers and direct amplitudes agree. |
 | [H003](NEXT.md) | Educational · archived as a hand exercise | Distinguish two networks with one additional query. No exhaustive search or blind trial. |
