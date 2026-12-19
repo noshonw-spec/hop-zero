@@ -1,0 +1,120 @@
+{
+  "one_ring": {
+    "pairs_checked": 45,
+    "maximally_mixed_pairs": 45,
+    "triples_checked": 360,
+    "even_probability_X1_Z2_Z10": 1.0,
+    "deterministic_even_XZZ": [
+      [
+        1,
+        2,
+        10
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        3,
+        5
+      ],
+      [
+        5,
+        4,
+        6
+      ],
+      [
+        6,
+        5,
+        7
+      ],
+      [
+        7,
+        6,
+        8
+      ],
+      [
+        8,
+        7,
+        9
+      ],
+      [
+        9,
+        8,
+        10
+      ],
+      [
+        10,
+        1,
+        9
+      ]
+    ],
+    "other_nonzero_XZZ": []
+  },
+  "two_rings": {
+    "pairs_checked": 45,
+    "maximally_mixed_pairs": 45,
+    "triples_checked": 360,
+    "even_probability_X1_Z2_Z10": 0.5,
+    "deterministic_even_XZZ": [
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        3,
+        5
+      ],
+      [
+        5,
+        1,
+        4
+      ],
+      [
+        6,
+        7,
+        10
+      ],
+      [
+        7,
+        6,
+        8
+      ],
+      [
+        8,
+        7,
+        9
+      ],
+      [
+        9,
+        8,
+        10
+      ],
+      [
+        10,
+        6,
+        9
+      ]
+    ],
+    "other_nonzero_XZZ": []
+  }
+}
