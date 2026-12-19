@@ -2,16 +2,18 @@
 
 This is the status index. Preserve rejected claims and inconclusive runs. Add dated changes below instead of silently replacing an earlier conclusion.
 
-| ID | Claim under test | Stage and disposition | Evidence | Next action |
-| --- | --- | --- | --- | --- |
-| [H001](H001.md) | Hop volume meets five stated calibration targets | Tested · supported within fixtures | [Counts](../experiments/results/H001.csv) and [checks](../tests/test_experiments.py) | Independent rerun and review of the scale choice |
-| [H002](H002.md) | Every preparation graph’s connectivity is determined by all pair marginals | Tested · refuted by counterexample | [Exact parity results](../experiments/results/H002.json) and [checks](../tests/test_experiments.py) | Independently derive the pair and triple predictions |
-| [H003](NEXT.md) | All-origin volume profiles uniquely identify a connected regular graph up to relabeling for 1–6 vertices | Proposed · open | No run recorded | Human prediction and blind design review |
+| ID | Scope and disposition | Evidence or next decision |
+| --- | --- | --- |
+| [L001](literature/README.md) | Active · prompts prepared, submissions pending | Compare prior art, reproducibility and value to a specialist before choosing a replication or stopping. |
+| [H001](H001.md) | Calibration · five growth targets met | [Counts](../experiments/results/H001.csv) and Fable’s distance-histogram calculation agree. |
+| [H002](H002.md) | Calibration · pair sufficiency refuted on known examples | [Original](../experiments/results/H002.json) and [wider scan](../experiments/results/H002-pauli.csv). Fable's stabilizers and direct amplitudes agree. |
+| [H003](NEXT.md) | Educational · archived as a hand exercise | Distinguish two networks with one additional query. No exhaustive search or blind trial. |
 
 ## Decision history
 
 - 2026-12-18 · [Protocols](https://github.com/noshonw-spec/hop-zero/commit/7321fc8bf2d92130622bcbfb713f6ed65bbda75e) fixed the H001 thresholds and documented the prior knowledge for H002.
 - 2026-12-18 · [First implementation](https://github.com/noshonw-spec/hop-zero/commit/cd4f5e5534572f17ea1f891949da4063f4f83f75) passed both sets of checks. [Run notes](../experiments/README.md) distinguish rejecting the H002 universal claim from reproducing the predicted counterexample.
+- 2026-12-18 · [Joint review decisions](reviews/README.md) narrow the active scope, preserve calibration history and record the human choice to count collaboration skill separately. H001 and H002 supply no prospective human predictions. L001 is prepared for dispatch.
 
 ## Rejected ideas and unresolved failures
 

@@ -1,31 +1,47 @@
 # Research charter
 
-**What relationships could give an internal observer evidence for spatial geometry, and which assumptions supplied that geometry in advance?**
+**What can an observer infer about a network or a quantum state from limited measurements? Which apparent features were built into the model before anyone measured anything?**
 
-We investigate emergent spacetime as a hypothesis. A continuous background, a discrete substrate and descriptions that agree only at particular scales remain alternatives. No experiment here presupposes that nature is a computer or that gravity must emerge from entanglement.
+The long-term motivation is the possibility that spacetime emerges from more fundamental relationships. We treat this as a hypothesis. A graph that represents a quantum state need not describe physical space.
 
-## Program and exit criteria
+## Three independent ways to succeed
 
-| Stage | Question | Useful stopping point |
-| --- | --- | --- |
-| 1. Network inference | Which graphs can an observer distinguish with a limited measurement budget? | Produce a reconstruction or two different graphs that defeat it. H001 calibrates the counts. H003 tests ambiguity. |
-| 2. Dimension | When do different ways of estimating dimension agree? | Compare volume growth with a random walk on matched controls. Report scales of disagreement and boundary effects. |
-| 3. Quantum information | Can we replicate a published geometric reconstruction? | Select one explicit example from Cao et al., document its state restrictions, and match a specified observable within a tolerance fixed in advance. |
-| 4. Higher-order information | What becomes detectable when the observer can combine three or more measurements? | Extend H002 to a stated family, with a resource budget, a failure example and a noise model. |
-| 5. Causality | Can internal signals define a consistent ordering of events? | Compare two update rules and identify any clock, direction or causal order supplied by the modeler. |
-| 6. Gravity | Can a derived geometry respond to an energy-like quantity in a known limit? | Define observables, dimensions and units. Reproduce a specific weak-field benchmark or document its failure. |
-| 7. Physical predictions | Does a candidate model differ observably from an established theory? | State the competing predictions, uncertainty, accessible regime and observation that could reject the candidate. |
+| Objective | Evidence of progress |
+| --- | --- |
+| Foundational physics | Clarify an assumption, limit or mechanism in a specified physical model. Identify the observable and explain exactly what the result allows us to infer. |
+| Original contribution | Produce a useful, externally checkable result, counterexample, dataset or replication finding. Compare with the closest published work and seek independent scrutiny before claiming priority. An adjacent subject can qualify. |
+| Skill in leading AI collaborators | The human investigator improves a repeatable skill such as assigning independent methods, catching a shared assumption or resolving conflict. Save a before-and-after example and try the improved approach on another task. |
 
-Later stages are conditional. If the earlier evidence does not justify an extension, publish the limitation and stop that line. There is no assumption these stages converge on one theory.
+Progress on one objective can stand on its own. Report which objective the evidence supports. A productive collaboration may yield a negative scientific result.
 
-## Standards of evidence
+## Track 1 · Science
 
-- **Distinguish what is given from what is inferred.** List supplied edges, subsystem choices, symmetries, coordinates, clocks and observer powers. Count the information the observer receives. A coordinate-free interface can hide geometry built into a generator.
-- **State the strength of the result.** Label a conjecture, a finite computation, a mathematical derivation, a checked formal theorem and an empirical observation separately. A counterexample can settle a universal claim. A million positive examples usually cannot.
-- **Check the failure path.** Use a known answer, a case where the method should fail, and a second calculation with different failure modes. Specify precision, units, approximations and limiting behavior when relevant.
-- **Audit formal proofs.** For a Lean result, include the mathematical statement in plain language, pinned toolchain and dependencies, build command and axiom report. Inspect definitions, nonempty premises and any placeholders. A checked proof only supports the exact formal statement. We have no Lean proof yet.
-- **Require a physical interpretation.** Before making a claim about nature, identify measurable quantities, recover relevant established limits, compare alternative explanations, quantify uncertainty and seek independent domain review. A graph simulation alone cannot validate a theory of gravity.
+[The current search](literature/README.md) asks which measurements reveal information that simpler summaries miss. Read primary work and check for existing results before choosing a study. Reproduce a published calculation, then attempt one bounded extension if it survives review. Favor work with a defensible link to foundations. Keep an adjacent opportunity if its independent scientific value warrants it.
 
-## The collaboration question
+| Stage | Status and useful stopping point |
+| --- | --- |
+| 1. Network inference | Calibration. Identify a pair that defeats a proposed reconstruction and one extra observation that separates them. H003 is a hand exercise. |
+| 2. Dimension | Optional. Compare volume growth and a random walk on matched controls. Report boundary effects and scales of disagreement. |
+| 3. Quantum information | Candidate replication. Select a published table or example, specify inputs and equivalence assumptions, and reproduce it within justified tolerance. A graph-state paper and geometric reconstruction are alternatives. |
+| 4. Higher-order information | Candidate extension. State the admissible states, measurement cost and failure example. Include noise when relevant. A known result or infeasible check ends the proposed extension. |
 
-Can a human researcher working with several AI systems identify a testable problem, understand the result and contribute a useful distinction that survives independent review? Track predictions, changed decisions, errors and costs in the [collaboration log](COLLABORATION.md). A successful example would document a possibility. Measuring an advantage over another research method would require a controlled comparison.
+## Parked questions
+
+No demonstrated implication currently connects these calculations to gravity. Reopen a question only with a concrete physical model, relevant prior work and an independently checkable intermediate prediction.
+
+| Stage | Exit criterion retained for future consideration |
+| --- | --- |
+| 5. Causality | Compare two update rules for internal signals. Identify supplied clocks, directions and event order. |
+| 6. Gravity | Define observables, dimensions and units. Reproduce a specified weak-field limit or document its failure. |
+| 7. Physical predictions | Compare quantitative predictions with an established theory. State uncertainty, accessible regime and an observation that could rule out the candidate. |
+
+## Track 2 · Human and AI collaboration
+
+The human investigator directs the program. The coordinator organizes evidence. Scientific leadership rotates by task and the coordinator’s claims are open to independent challenge. The [collaboration log](COLLABORATION.md) records actual interventions and skill development. Separate different methods from different model names. A comparative claim about effectiveness requires matched tasks and a baseline.
+
+## Evidence standards
+
+- Identify which labels, coordinates, symmetries, subsystems, clocks, settings and copies the observer receives. Compare alternatives under the same information budget.
+- Distinguish derivation, finite computation, formal proof and empirical measurement. Give a failure case and check by a different method or an outside reference. Test units, precision and limiting behavior when applicable.
+- For a Lean result, supply the plain-language claim, pinned dependencies, build command and axiom report. Inspect definitions, premises and placeholders. A formal proof certifies only its formal statement.
+- Before a physical claim, recover relevant established limits, compare alternatives, quantify uncertainty and seek independent domain review. Simulated evidence alone cannot validate a theory of gravity.

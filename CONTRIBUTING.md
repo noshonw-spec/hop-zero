@@ -12,7 +12,7 @@ Start with a concrete observation, question, reproduction or counterexample. A s
 
 Choose an unused ID in the [register](research/REGISTER.md). Copy the [template](research/TEMPLATE.md) into research/ with that ID. Write down what information would be available to the observer. Give a small example somebody else can check. Include contrary results and relevant papers in the [reading ledger](research/sources.md).
 
-The usual sequence is proposed → protocol frozen → tested → reviewed → archived. Track the disposition separately as supported within scope, refuted, inconclusive or invalid run. Reopen with a linked revision and a reason. Keep previous protocols and data accessible.
+For original work, first document how the question differs from the closest primary result. Then propose, test, review and archive. Freeze the protocol ahead of a confirmatory run with an uncertain outcome. For an exact result include a derivation or witness and a separate check. Track the disposition separately as supported within scope, refuted, inconclusive or invalid run. Reopen with a linked revision and a reason. Keep previous protocols and data accessible.
 
 Use a focused branch and pull request for collaborative changes. If a study needs a new tool, explain why and pin its version. Keep small deterministic outputs under experiments/results/. For large data use a durable reference with provenance, digest and reproduction steps. Never replace the only copy of a negative result.
 

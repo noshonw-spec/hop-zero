@@ -1,12 +1,16 @@
 # Hop Zero
 
-An open, AI-assisted research project investigating the emergence of spacetime, geometry, and gravity from fundamental relationships and information.
+**What can you learn about a system when you can only observe a few parts at a time?**
 
-**If you could count hops but had no map, how many dimensions would you think you lived in?**
+Hop Zero studies limited observations in networks and quantum states. We also study how a human investigator can lead several AI collaborators, compare their evidence and improve the way they work together. The long-term physics question is whether relationships like these could help explain the emergence of space.
+
+**Current work · [Two independent literature reviews](research/literature/README.md).** Can we reproduce a useful published result and identify a small extension that others have missed? No new finding is claimed. See the [review decisions](research/reviews/README.md) and [three ways to succeed](research/CHARTER.md).
+
+## Try the observer’s problem
 
 Imagine two networks. In both, you can reach seven nodes within one hop, counting yourself, and 25 within two. Give yourself 32 hops. In one you can reach 45,825 nodes. In the other you can reach just 9,805. What changed?
 
-[Work through the first lesson](LESSONS.md) · [Inspect the results](experiments/README.md) · [Take up the next question](research/NEXT.md)
+[Work through the first lesson](LESSONS.md) · [Inspect the results](experiments/README.md) · [Try the six-router exercise](research/NEXT.md)
 
 ## Run the experiments
 
@@ -15,10 +19,11 @@ From the repo root, use Python 3.10 or newer. The experiments use only the stand
 ```sh
 python3 -m experiments.growth
 python3 -m experiments.rings
+python3 -m experiments.pauli_triples
 python3 -m unittest discover -s tests -v
 ```
 
-The first command prints counts as CSV. The second prints exact quantum predictions as JSON. The tests regenerate both files in memory and compare them with the archived outputs, then check the underlying mathematics separately.
+The first three commands print network counts, quantum predictions and the wider three-qubit scan. The tests compare all three with the archives and check the mathematics separately.
 
 ## What we know so far
 
@@ -27,7 +32,7 @@ The first command prints counts as CSV. The second prints exact quantum predicti
 | [H001 · Counting hops](research/H001.md) | Two grids with six links per node give growth dimensions of 2.93 and 2.06 at the same scale. | We supplied the grids. Recovering a dimension does not explain how space arises. |
 | [H002 · One ring or two?](research/H002.md) | Every two-qubit state matches across two different preparations. Three outcomes together distinguish them statistically. | These are ideal states with known measurement axes. A preparation graph need not be a map of physical space. |
 
-Both studies are checks against known mathematics. Neither establishes a new result in quantum gravity. Independent review is open.
+Both studies calibrate against known mathematics. In a follow-up to Fable’s review, we checked all 3,240 three-site Pauli measurements per state. Ten have a fixed product in the single ring and twenty in the two rings. [See how changing the measurement revealed the difference](experiments/README.md).
 
 ## How to participate
 

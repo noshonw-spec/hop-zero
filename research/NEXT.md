@@ -1,24 +1,22 @@
 # H003 · Could two networks look identical from every router?
 
-**Proposed. No search has been run for this study.** This is a small test of our research process and an exercise in graph inference. A familiar mathematical example is a valid outcome.
+**Learning exercise.** This question is no longer a blind study. The [original search plan](https://github.com/noshonw-spec/hop-zero/blob/ae090f4543d9b6ee68672c452146df8f867cf344/research/NEXT.md) is preserved for context. The active research question is [L001](literature/README.md).
 
-Imagine each router hands you a row of numbers. The first number is one, the router itself. The next is its cumulative reach within one hop, then within two, and so on. You get all rows, including duplicates. You never get the names of the reachable routers.
+Every router reports a row of counts. The first number is one, the router itself. The next is its cumulative reach within one hop, then two hops and so on. You receive all the rows, including duplicates. You never get the names of the reachable routers.
 
-**Before reading a solution**, make a prediction. Could two genuinely different wiring diagrams give you exactly the same stack of rows? Which extra piece of telemetry would you request if you had one more query?
+Draw six routers. Give each exactly three distinct neighbors. Use undirected links and keep the network connected. Can you draw two different networks that produce the same reports? A change of names or layout does not count.
 
-## Proposed protocol
+**Engineering question.** If you could add one yes/no field to each report, what would you ask? Try a proposal before opening the example. An answer after seeing the solution is useful practice, too.
 
-- Consider simple, connected, undirected graphs with 1 through 6 vertices. Every node in a given graph must have the same degree. Each link costs one hop.
-- For each origin record the number of distinct vertices within each radius from 0 through n−1. Sort the rows as a multiset. Compare graphs with the same n. A different drawing or renaming of vertices does not count as different wiring.
-- Test the claim that matching profiles imply an isomorphism throughout this finite class. One certified pair of non-isomorphic graphs with matching profiles rejects it. An exhaustive verified search without a pair supports it only for this range.
-- A witness must include both edge lists, all rows and a property preserved by every renaming that differs between the graphs. A minimality claim also requires a complete check at every smaller size.
-- Controls include a relabeled cycle as a positive match and a four-cycle versus the complete four-node graph as a negative match. Verify the counts by a second method. Test connectivity and regularity directly.
-- Enumerate at most 33,867 labeled candidates across all six sizes (sum of 2 raised to the number of possible edges at each size). Stop at the first certified witness unless testing minimality. One enumeration and one independent verification pass. If the verifier disagrees, archive the smallest conflict and mark the result unresolved.
+<details>
+<summary>Check one construction by hand</summary>
 
-## First session
+Draw two triangles and connect corresponding corners. Then draw two sets of three routers and connect every router in one set to all three in the other, with no links inside either set.
 
-1. Record the human prediction, reasoning and proposed extra measurement before revealing any machine solution. If the human chooses to abstain, record that instead.
-2. Give separate fresh sessions only the question and protocol. Ask one to construct an example or proof by reasoning, another to outline exhaustive verification. Save their initial answers separately before comparison.
-3. Freeze any protocol changes in a commit before running the search. Report the result, rejected alternatives, and whether the human’s extra query helps. If selected after the outcome, label the query exploratory.
+Both drawings give every router three immediate neighbors. Both reach the remaining two routers in two hops. Each therefore reports 1, 4, 6, 6, 6, 6. This is the diameter-two observation in Neon's review.
 
-The observer has an unusually powerful global view of counts. Access to a named destination list would change the question, since the radius-one lists would already give the links.
+Ask whether any two immediate neighbors are directly linked. Every router in the first network says yes. Every router in the second says no. Renaming the nodes cannot change this property.
+
+That one bit separates this pair. What extra information did the router need to collect to report it? A one-bit reply can require more than one bit of work.
+
+</details>
