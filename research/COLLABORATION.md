@@ -33,6 +33,10 @@ The investigator commissioned distinct reviews, supplied Neon’s assessment whe
 
 **Skill to practice.** The investigator can ask for evidence that would change a recommendation, compare what each reviewer actually verified, and make a decision that an outsider can trace. Before opening the returns, optionally record one criterion that would kill a project or justify a pivot. If already exposed, date any reflection as retrospective.
 
+**Investigator priorities · 2026-12-18.** Computational feasibility and personal interest are the two leading considerations for L001. The investigator left their relative weight and any cutoffs open.
+
+For each candidate, estimate the time and memory needed for both a small laptop pilot and the proposed full study. Distinguish measurements from projections. Explain the underlying question in plain language, including what a negative result would teach. Leave the judgment of personal interest to the investigator.
+
 **At reconciliation**, capture the original assignment, one source or disagreement that affected the decision, what the investigator changed or retained and why, and a revised instruction to try next time. Save original reports before rebuttals. Record first-hand sources unique to each search, unsupported claims caught, time or cost if available, and unresolved issues. A useful check of improvement is whether the revised instruction prevents the same failure on a later comparable task.
 
 Future comparisons can rotate scientific leadership, swap specialist roles, compare isolated and informed reviews, add an adversarial pass, or vary autonomy under a fixed budget. Vary one factor at a time with matched tasks before drawing comparative conclusions. A single case cannot rank models.
